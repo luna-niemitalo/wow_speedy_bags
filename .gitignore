@@ -1,5 +1,8 @@
 .direnv
 
+# Claude Code local state can hold secrets, never commit
+.claude/
+
 # Cloned competitor addons + any WoW API reference material.
 # Read-only reference, never our own history — see references/README.md.
 /references/*
